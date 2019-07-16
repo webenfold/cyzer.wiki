@@ -1,0 +1,332 @@
+## Cyz-inc [Root Folder]
+
+  <li>Admin
+    <ul>
+      <li>Assets
+      <ul>
+      <li>Bootstrap</li>
+      <li>Css</li>
+      <li>Cyzer-icons</li>
+      <li>Js</li>
+      <li>Media</li>
+    </ul>
+  <li>Controllers</li>
+    <ul>
+      <li>Ajax</li>
+          <ul>
+      <li>App-deploy</li>
+            <ul>
+      <li>Upload.php</li>
+</ul>
+<li>App-view</li>
+       <ul>
+      <li>Function.php</li>
+      </ul>
+      <li>Get-code</li>
+            <ul>
+      <li>Function.php</li>
+      </ul>
+      </ul>
+      <li>Gateway</li>
+                  <ul>
+      <li>Login.php</li>
+      <li>Logout.php</li>
+      <li>Session-verify.php</li>
+      </ul>
+      <li>Panel</li>
+                        <ul>
+      <li>Application</li>
+                    <ul>
+      <li>Deployment</li>
+                  <ul>
+      <li>Main.php</li>
+      </ul>
+      </ul>
+      <li>Dashboard</li>
+                    <ul>
+      <li>Main.php</li>
+      </ul>
+      <li>Redner</li>
+                 <ul>
+      <li>Nav.php</li>
+      </ul>
+      <li>Setup</li>
+               <ul>
+      <li>Apache</li>
+             <ul>
+      <li>Setup.php</li>
+      </ul>
+<li>Db</li>
+      <ul>
+      <li>Config-constructor.php</li>
+      <li>Setup.php</li>
+      </ul>
+      <li>Su</li>
+         <ul>
+      <li>Config-constructor.php</li>
+      <li>Setup.php</li>
+      </ul>
+           <li>Config-constructor.php</li>
+           </ul>
+           <li>Libraries.php</li>
+           <li>Routing.php</li>
+           </ul>
+              <li>Views</li>
+                     <ul>
+      <li>Instances</li>
+                     <ul>
+      <li>Ajax</li>
+                       <ul>
+      <li>App-deploy</li>
+                   <ul>
+      <li>Deploy.php</li>
+         <li>Upload.php</li>
+         </ul>
+            <li>App-model</li>
+                             <ul>
+      <li>Get-jdb-tables.php</li>
+      </ul>
+            <li>App-views</li>
+                                         <ul>
+      <li>View.static.php</li>
+      </ul>
+      <li>Get-code</li>
+                                       <ul>
+      <li>Get-code.static.php</li>
+      </ul>
+            <li>Update.php</li>
+            </ul>
+                    <li>Editor</li>
+<ul>
+      <li>App-editor</li>
+      <ul>
+      <li>Body.php</li>
+      </ul>
+           <li>App.editor.php</li>
+           </ul>
+<li>Gateway</li>
+      <ul>
+      <li>Templates</li>
+           <ul>
+      <li>Body</li>
+       <ul>
+      <li>Login.php</li>
+      </ul>
+            <li>Footer</li>
+                 <ul>
+      <li>Footer.php</li>
+            </ul>
+               <li>Header</li>
+<ul>
+      <li>Header.php</li>
+      <li>Title.php</li>
+</ul>
+</ul>
+<li>Login.php</li>
+<li>Logout.php</li>
+</ul>
+<li>Panel</li>
+<ul>
+      <li>App-model</li>
+      <ul>
+      <li>Jdb</li>
+            <ul>
+      <li>Body.php</li>
+      </ul>
+      <li>App-model.php</li>
+      <li>Jdb-editor.php</li>
+            </ul>
+                  <li>App-view</li>
+                              <ul>
+      <li>Body.php</li>
+         </ul>
+         <li>Application</li>
+         <ul>
+      <li>Deployment</li>
+      <ul>
+      <li>Body.php</li>
+       </ul>
+          <li>Deployment.php</li>
+ </ul>
+<li>Dashboard</li>
+   <ul>
+      <li>Body.php</li>
+       </ul>
+<li>Profile</li>
+  <ul>
+      <li>Profile-body.php</li>
+</ul>
+<li>App-view.php</li>
+<li>Dashboard.php</li>
+<li>Profile.php</li>
+</ul>
+<li>Setup</li>
+<ul>
+      <li>Templates</li>
+      <ul>
+      <li>Body</li>
+      <ul>
+      <li>Db-setup.php</li>
+ <li>Db-setup.php</li>
+<li>Error.php</li>
+<li>Su-setup.php</li>
+<li>Welcome.php</li>
+</ul>
+ <li>Footer</li>
+ <ul>
+      <li>Footer.php</li>
+</ul>
+<li>Header</li>
+ <ul>
+      <li>Header.php</li>
+      <li>Title.php</li>
+</ul>
+</ul>
+<li>Install.php</li>
+</ul>
+<li>Templates</li>
+ <ul>
+      <li>Footer</li>
+       <ul>
+      <li>Footer.php</li>
+      </ul>
+      <li>Header</li>
+<ul>
+      <li>Header.php</li>
+      <li>Nav.php</li>
+</ul>
+</ul>
+<li>Utils</li>
+<ul>
+      <li>Maintenance.php</li>
+      <li>No-app.php</li>
+</ul>
+</ul>
+</ul>
+</ul>
+</ul>
+<li>Boot</li>
+<ul>
+      <li>Cyz-shutdown.php</li>
+      <li>Cyz-start.php</li>
+        <li>Start-app.php</li>
+      <li>Start-su-panel.php</li>
+</ul>
+</ul>
+<li>Comp</li>
+<ul>
+      <li>Core</li>
+      <ul>
+      <li>Functions</li>
+      <ul>
+      <li>Read-header.php</li>
+      </ul>
+      <li>Includes</li>
+        <ul>
+      <li>App.db.php</li>
+      </ul>
+      </ul>
+<li>Database</li>
+<ul>
+      <li>Base.php</li>
+      <li>Main.php</li>
+</ul>
+<li>Integration</li>
+<ul>
+      <li>App</li>
+      <ul>
+      <li>Compiler</li>
+      <ul>
+      <li>View.compiler.php</li>
+      </ul>
+      <li>Watcher</li>
+<ul>
+      <li>View.watcher.php</li>
+</ul>
+ <li>Main.php</li>
+ </ul>
+ </ul>
+ <li>Maintenance</li>
+ <ul>
+      <li>Functions.php</li>
+      <li>Main.php</li>
+      <li>Maintenance.php</li>
+</ul>
+<li>Sandbox</li>
+ <ul>
+      <li>Main.php</li>
+      <li>Update.app.php</li>
+</ul>
+<li>Templating</li>
+ <ul>
+	   <li>Hooks.php</li>
+      <li>Main.php</li>
+</ul>
+<li>Update</li>
+ <ul>
+      <li>Functions.php</li>
+      <li>Main.php</li>
+      <li>Update.php</li>
+</ul>
+<li>Base64.mod.php</li>
+</ul>
+<li>Lib</li>
+ <ul>
+	   <li>Cache</li>
+      <li>Cmd</li>
+       <ul>
+	   <li>Main.php</li>
+	   </ul>
+	   <li>File-management</li>
+	   <ul>
+	   <li>Main.php</li>
+	   </ul>
+	   <li>File-upload</li>
+	   <ul>
+	   <li>Main.php</li>
+	   </ul>
+	   <li>Form</li>
+	    <ul>
+	   <li>Main.php</li>
+	   </ul>
+	   <li>Jdb</li>
+	   	    <ul>
+	   <li>Base.php</li>
+	   <li>JDB.php</li>
+	   </ul>
+	   <li>Optimize</li>
+	     <ul>
+	   <li>Main.php</li>
+	   </ul>
+	      <li>Security</li>
+	           <ul>
+	   <li>Main.php</li>
+	   </ul>
+	    <li>Smtp</li>
+	     <ul>
+	   <li>Main.php</li>
+	   </ul>
+	   <li>Sniffer</li>
+	   <ul>
+	   <li>Main.php</li>
+	   </ul>
+	   <li>Usm</li>
+	   <ul>
+	   <li>Base.php</li>
+	   <li>Main.php</li>
+	   </ul>
+	    <li>Validator</li>
+	    <ul>
+	   <li>Character.php</li>
+	   <li>Input.php</li>
+	   </ul> 
+</ul>
+<li>Routing</li>
+ <ul>
+	   <li>Cyz-dir.php</li>
+	   <li>Cyz-junction.php</li>
+	   <li>Cyz-routing.php</li>
+	   <li>Cyz-url-fetch.php</li>
+	   <li>Cyz-url-rewrite.php</li>
+	   </ul> 
+	   <li>Cyz-version.php</li>
