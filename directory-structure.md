@@ -1,4 +1,4 @@
-## Cyz-inc [Root Folder]
+## Cyz-inc
 
 <li>Admin
     <ul>
