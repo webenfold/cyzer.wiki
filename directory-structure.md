@@ -16,7 +16,7 @@
           <ul>
       <li>App-deploy</li>
             <ul>
-      <li>Upload.php</li>
+      <li>[Upload.php](https://github.com/webenfold/cyzer/wiki/upload.php)</li>
 </ul>
 <li>App-view</li>
        <ul>
