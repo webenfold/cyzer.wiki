@@ -56,7 +56,7 @@
              <ul>
       <li>Setup.php</li>
       </ul>
-<li>Db</li>
+<li>DB</li>
       <ul>
       <li>Config-constructor.php</li>
       <li>Setup.php</li>
