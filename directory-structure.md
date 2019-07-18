@@ -167,7 +167,6 @@
       <li>Body</li>
       <ul>
       <li>Db-setup.php</li>
- <li>Db-setup.php</li>
 <li>Error.php</li>
 <li>Su-setup.php</li>
 <li>Welcome.php</li>
